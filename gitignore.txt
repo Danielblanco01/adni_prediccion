@@ -1,0 +1,24 @@
+# Datos (no se versionan por políticas de ADNI)
+*.csv
+TADPOLE_*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# Artefactos
+*.pkl
+*.joblib
+
+# Sistema
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
